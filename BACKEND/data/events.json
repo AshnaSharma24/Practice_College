@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "DJ NIGHT",
+    "date": "2025-08-21"
+  },
+  {
+    "id": 2,
+    "name": "Hackathon",
+    "date": "2025-08-28"
+  },
+  {
+    "id": 4,
+    "name": "API Workshop",
+    "date": "2025-09-18"
+  },
+  {
+    "id": 5,
+    "name": "Stand Up",
+    "date": "2025-09-06"
+  }
+]
